@@ -1,25 +1,32 @@
-import { Button } from "@/components/ui/button";
-import { Loader2 } from "lucide-react";
-import { Streamdown } from 'streamdown';
+import { Header, Hero } from "@/components/site/Hero";
+import { Gallery } from "@/components/site/Gallery";
+import {
+  About,
+  CtaBand,
+  Location,
+  Process,
+  Services,
+  TrustBar,
+} from "@/components/site/Sections";
+import { FloatingActions, Footer, QuoteForm } from "@/components/site/Contact";
 
-/**
- * All content in this page are only for example, replace with your own feature implementation
- * When building pages, remember your instructions in Frontend Workflow, Frontend Best Practices, Design Guide and Common Pitfalls
- */
 export default function Home() {
-  // If theme is switchable in App.tsx, we can implement theme toggling like this:
-  // const { theme, toggleTheme } = useTheme();
-
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen bg-steel-950 pb-14 lg:pb-0">
+      <Header />
       <main>
-        {/* Example: lucide-react for icons */}
-        <Loader2 className="animate-spin" />
-        Example Page
-        {/* Example: Streamdown for markdown rendering */}
-        <Streamdown>Any **markdown** content</Streamdown>
-        <Button variant="default">Example Button</Button>
+        <Hero />
+        <TrustBar />
+        <Services />
+        <Gallery />
+        <CtaBand />
+        <About />
+        <Process />
+        <Location />
+        <QuoteForm />
       </main>
+      <Footer />
+      <FloatingActions />
     </div>
   );
 }

@@ -4,6 +4,23 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+
+  --color-steel-950: #0a0c0d;
+  --color-steel-900: #111416;
+  --color-steel-850: #161a1c;
+  --color-steel-800: #1d2225;
+  --color-steel-700: #2a3034;
+  --color-steel-600: #3d4549;
+  --color-steel-400: #8b9498;
+  --color-steel-200: #d5dadd;
+
+  --color-lime: #b7d32e;
+  --color-lime-bright: #d4f03d;
+  --color-lime-dark: #8fa61f;
+  --color-spark: #ff8a1f;
+
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -43,82 +60,60 @@
 }
 
 :root {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-600);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --radius: 0.65rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.235 0.015 65);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.235 0.015 65);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.235 0.015 65);
-  --secondary: oklch(0.98 0.001 286.375);
-  --secondary-foreground: oklch(0.4 0.015 65);
-  --muted: oklch(0.967 0.001 286.375);
-  --muted-foreground: oklch(0.552 0.016 285.938);
-  --accent: oklch(0.967 0.001 286.375);
-  --accent-foreground: oklch(0.141 0.005 285.823);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.92 0.004 286.32);
-  --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.623 0.214 259.815);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.235 0.015 65);
-  --sidebar-accent: oklch(0.967 0.001 286.375);
-  --sidebar-accent-foreground: oklch(0.141 0.005 285.823);
-  --sidebar-border: oklch(0.92 0.004 286.32);
-  --sidebar-ring: oklch(0.623 0.214 259.815);
-}
-
-.dark {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-500);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.85 0.005 65);
-  --card: oklch(0.21 0.006 285.885);
-  --card-foreground: oklch(0.85 0.005 65);
-  --popover: oklch(0.21 0.006 285.885);
-  --popover-foreground: oklch(0.85 0.005 65);
-  --secondary: oklch(0.24 0.006 286.033);
-  --secondary-foreground: oklch(0.7 0.005 65);
-  --muted: oklch(0.274 0.006 286.033);
-  --muted-foreground: oklch(0.705 0.015 286.067);
-  --accent: oklch(0.274 0.006 286.033);
-  --accent-foreground:  oklch(0.92 0.005 65);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.488 0.243 264.376);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --sidebar: oklch(0.21 0.006 285.885);
-  --sidebar-foreground: oklch(0.85 0.005 65);
-  --sidebar-accent: oklch(0.274 0.006 286.033);
-  --sidebar-accent-foreground:  oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.488 0.243 264.376);
+  --radius: 0.5rem;
+  --primary: #b7d32e;
+  --primary-foreground: #0a0c0d;
+  --sidebar-primary: #b7d32e;
+  --sidebar-primary-foreground: #0a0c0d;
+  --chart-1: #b7d32e;
+  --chart-2: #d4f03d;
+  --chart-3: #8fa61f;
+  --chart-4: #ff8a1f;
+  --chart-5: #8b9498;
+  --background: #0a0c0d;
+  --foreground: #f1f3f4;
+  --card: #161a1c;
+  --card-foreground: #f1f3f4;
+  --popover: #161a1c;
+  --popover-foreground: #f1f3f4;
+  --secondary: #1d2225;
+  --secondary-foreground: #d5dadd;
+  --muted: #1d2225;
+  --muted-foreground: #9aa3a7;
+  --accent: #22282b;
+  --accent-foreground: #f1f3f4;
+  --destructive: #e5484d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(255, 255, 255, 0.09);
+  --input: rgba(255, 255, 255, 0.14);
+  --ring: #b7d32e;
+  --sidebar: #111416;
+  --sidebar-foreground: #f1f3f4;
+  --sidebar-accent: #1d2225;
+  --sidebar-accent-foreground: #f1f3f4;
+  --sidebar-border: rgba(255, 255, 255, 0.09);
+  --sidebar-ring: #b7d32e;
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: 0.01em;
   }
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
@@ -134,25 +129,12 @@
 }
 
 @layer components {
-  /**
-   * Custom container utility that centers content and adds responsive padding.
-   *
-   * This overrides Tailwind's default container behavior to:
-   * - Auto-center content (mx-auto)
-   * - Add responsive horizontal padding
-   * - Set max-width for large screens
-   *
-   * Usage: <div className="container">...</div>
-   *
-   * For custom widths, use max-w-* utilities directly:
-   * <div className="max-w-6xl mx-auto px-4">...</div>
-   */
   .container {
     width: 100%;
     margin-left: auto;
     margin-right: auto;
-    padding-left: 1rem; /* 16px - mobile padding */
-    padding-right: 1rem;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
   }
 
   .flex {
@@ -162,16 +144,117 @@
 
   @media (min-width: 640px) {
     .container {
-      padding-left: 1.5rem; /* 24px - tablet padding */
-      padding-right: 1.5rem;
+      padding-left: 1.75rem;
+      padding-right: 1.75rem;
     }
   }
 
   @media (min-width: 1024px) {
     .container {
-      padding-left: 2rem; /* 32px - desktop padding */
-      padding-right: 2rem;
-      max-width: 1280px; /* Standard content width */
+      padding-left: 2.5rem;
+      padding-right: 2.5rem;
+      max-width: 1320px;
     }
+  }
+
+  /* Signature: diagonal steel plate edge */
+  .clip-slant {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+  .clip-notch-tr {
+    clip-path: polygon(0 0, calc(100% - 2.5rem) 0, 100% 2.5rem, 100% 100%, 0 100%);
+  }
+  .clip-notch-bl {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 2.5rem 100%, 0 calc(100% - 2.5rem));
+  }
+
+  /* Brushed-steel texture */
+  .bg-brushed {
+    background-image:
+      repeating-linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.012) 0px,
+        rgba(255, 255, 255, 0.012) 1px,
+        transparent 1px,
+        transparent 3px
+      ),
+      linear-gradient(180deg, #161a1c 0%, #111416 100%);
+  }
+
+  /* Hazard stripe accent (lime/black) */
+  .hazard {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      #b7d32e 0 10px,
+      #0a0c0d 10px 20px
+    );
+  }
+
+  /* Rivet dots */
+  .rivets {
+    background-image: radial-gradient(
+      circle,
+      rgba(255, 255, 255, 0.16) 1.5px,
+      transparent 2px
+    );
+    background-size: 14px 14px;
+  }
+
+  .text-stroke {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.22);
+    color: transparent;
+  }
+
+  .spark-glow {
+    background: radial-gradient(
+      closest-side,
+      rgba(255, 138, 31, 0.35),
+      rgba(183, 211, 46, 0.08) 55%,
+      transparent 100%
+    );
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 font-display text-sm font-semibold uppercase tracking-[0.28em] text-lime;
+  }
+
+  .section-title {
+    @apply font-display text-4xl font-bold uppercase leading-[0.95] sm:text-5xl lg:text-6xl;
+  }
+}
+
+@keyframes kenburns {
+  from {
+    transform: scale(1.02);
+  }
+  to {
+    transform: scale(1.14);
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-kenburns {
+  animation: kenburns 9s ease-out both;
+}
+
+.animate-marquee {
+  animation: marquee 32s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-kenburns,
+  .animate-marquee {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
   }
 }
