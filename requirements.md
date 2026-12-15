@@ -28,6 +28,7 @@ site de uma página, moderno e responsivo, com todas as informações do site or
 - Usar um parágrafo de apoio conciso na hero para reduzir a sensação de excesso, preservando o tamanho original do título e dos botões.
 
 ## Google Ads / SEO
+- Instalar uma única vez o container do Google Tag Manager `GTM-P4JBXNDH`; disponibilizar no `dataLayer` os eventos já usados pelo site.
 - Eventos no dataLayer: whatsapp_click, phone_click, generate_lead e conversion
   (IDs do Google Ads configuráveis em `client/src/lib/site.ts` e no bloco comentado do index.html).
 - HTML inicial com título, descrição, H1, conteúdo textual e JSON-LD LocalBusiness.
