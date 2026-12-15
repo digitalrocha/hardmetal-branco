@@ -214,9 +214,8 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.35 }}
             className="mt-3 max-w-xl text-lg leading-relaxed text-steel-200 sm:mt-8 sm:text-xl"
           >
-            Fabricação própria com alto padrão de qualidade, design arrojado e
-            acabamento impecável. Pontualidade acima de tudo, para residências,
-            construtoras, arquitetos e empresas.
+            Fabricação própria e sob medida, com design arrojado, acabamento de
+            qualidade e pontualidade.
           </motion.p>
 
           <motion.div

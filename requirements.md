@@ -25,6 +25,7 @@ site de uma página, moderno e responsivo, com todas as informações do site or
 - Barra fixa mobile (Ligar / WhatsApp / Como chegar) e botão flutuante no desktop.
 - No mobile, exibir por inteiro o título "Orçamento rápido e sem compromisso" na faixa de CTA, sem corte e sem ocultar a barra fixa inferior.
 - Na primeira tela mobile, manter visível acima da barra fixa a frase do hero "Orçamento rápido, sem compromisso".
+- Usar um parágrafo de apoio conciso na hero para reduzir a sensação de excesso, preservando o tamanho original do título e dos botões.
 
 ## Google Ads / SEO
 - Eventos no dataLayer: whatsapp_click, phone_click, generate_lead e conversion
