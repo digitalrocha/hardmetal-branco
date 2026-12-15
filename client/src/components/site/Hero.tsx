@@ -149,7 +149,7 @@ export function Hero() {
   return (
     <section
       id="inicio"
-      className="relative isolate flex min-h-[100svh] items-end overflow-hidden pb-16 pt-20 sm:pb-20 sm:pt-32 lg:items-center lg:pb-24"
+      className="relative isolate flex min-h-[100svh] items-start overflow-hidden pb-16 pt-20 sm:items-end sm:pb-20 sm:pt-32 lg:items-center lg:pb-24"
     >
       {/* Slideshow background */}
       <div className="absolute inset-0 -z-20">
@@ -180,7 +180,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="mb-3 flex flex-wrap items-center gap-3 sm:mb-6"
+            className="mb-2 flex flex-wrap items-center gap-3 sm:mb-6"
           >
             <span className="inline-flex items-center gap-2 rounded-full border border-lime/40 bg-lime/10 px-4 py-1.5 text-sm font-semibold text-lime">
               <span className="size-2 animate-pulse rounded-full bg-lime" />
@@ -192,7 +192,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
-            className="font-display text-[2.8rem] font-bold uppercase leading-[0.9] text-white sm:text-7xl lg:text-[6.5rem]"
+            className="font-display text-[3.1rem] font-bold uppercase leading-[0.9] text-white sm:text-7xl lg:text-[6.5rem]"
           >
             Portões, grades, escadas e{" "}
             <span className="relative inline-block text-lime">
@@ -212,7 +212,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.35 }}
-            className="mt-5 max-w-xl text-base leading-relaxed text-steel-200 sm:mt-8 sm:text-xl"
+            className="mt-3 max-w-xl text-lg leading-relaxed text-steel-200 sm:mt-8 sm:text-xl"
           >
             Fabricação própria com alto padrão de qualidade, design arrojado e
             acabamento impecável. Pontualidade acima de tudo, para residências,
@@ -223,12 +223,12 @@ export function Hero() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.5 }}
-            className="mt-6 flex flex-col gap-3 sm:mt-10 sm:flex-row sm:items-center"
+            className="mt-3 flex flex-col gap-3 sm:mt-10 sm:flex-row sm:items-center"
           >
             <button
               type="button"
               onClick={() => openWhatsApp(undefined, "hero")}
-              className="group inline-flex items-center justify-center gap-3 rounded-md bg-lime px-7 py-3 font-display text-lg font-bold uppercase tracking-wide text-steel-950 shadow-[0_10px_40px_-10px_rgba(183,211,46,0.6)] transition-all hover:bg-lime-bright hover:shadow-[0_10px_50px_-5px_rgba(183,211,46,0.7)] active:scale-[0.98] sm:py-4 sm:text-xl"
+              className="group inline-flex items-center justify-center gap-3 rounded-md bg-lime px-7 py-4 font-display text-xl font-bold uppercase tracking-wide text-steel-950 shadow-[0_10px_40px_-10px_rgba(183,211,46,0.6)] transition-all hover:bg-lime-bright hover:shadow-[0_10px_50px_-5px_rgba(183,211,46,0.7)] active:scale-[0.98]"
             >
               <WhatsAppIcon className="size-6 transition-transform group-hover:scale-110" />
               Pedir orçamento no WhatsApp
@@ -236,7 +236,7 @@ export function Hero() {
             <a
               href={`tel:${COMPANY.phonePrimaryE164}`}
               onClick={() => trackPhoneCall("hero")}
-              className="inline-flex items-center justify-center gap-3 rounded-md border border-white/25 bg-white/5 px-7 py-3 font-display text-lg font-semibold uppercase tracking-wide text-white backdrop-blur transition-all hover:border-lime hover:text-lime sm:py-4 sm:text-xl"
+              className="inline-flex items-center justify-center gap-3 rounded-md border border-white/25 bg-white/5 px-7 py-4 font-display text-xl font-semibold uppercase tracking-wide text-white backdrop-blur transition-all hover:border-lime hover:text-lime"
             >
               <Phone className="size-5" />
               {COMPANY.phonePrimaryDisplay}
@@ -247,7 +247,7 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.8 }}
-            className="mt-4 text-sm text-steel-400 sm:mt-6"
+            className="mt-2 text-sm text-steel-400 sm:mt-6"
           >
             Atendemos Porto Alegre e região · Orçamento rápido, sem compromisso
           </motion.p>
