@@ -340,7 +340,7 @@
   background-color: rgba(255, 255, 255, 0.05) !important;
 }
 
-.white-variant .gallery-caption {
+#root.white-variant .gallery-caption {
   color: #ffffff !important;
 }
 
