@@ -105,7 +105,7 @@ export function Gallery() {
                     <span className="font-display text-sm font-semibold uppercase tracking-widest text-lime">
                       {item.category}
                     </span>
-                    <p className="font-display text-xl font-bold uppercase leading-tight text-white">
+                    <p className="gallery-caption font-display text-xl font-bold uppercase leading-tight text-white">
                       {item.caption}
                     </p>
                   </div>
@@ -188,7 +188,7 @@ export function Gallery() {
                 alt={items[active].alt}
                 className="max-h-[80vh] w-auto rounded-lg object-contain"
               />
-              <figcaption className="mt-3 text-center font-display text-xl uppercase tracking-wider text-white">
+              <figcaption className="gallery-caption mt-3 text-center font-display text-xl uppercase tracking-wider text-white">
                 {items[active].caption}
                 <span className="ml-3 text-lime">
                   {active + 1}/{items.length}

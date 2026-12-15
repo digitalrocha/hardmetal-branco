@@ -313,6 +313,10 @@
   background-color: rgba(255, 255, 255, 0.05) !important;
 }
 
+.white-variant .gallery-caption {
+  color: #ffffff !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-kenburns,
   .animate-marquee {
