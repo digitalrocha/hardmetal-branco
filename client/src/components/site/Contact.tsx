@@ -330,7 +330,7 @@ export function FloatingActions() {
       >
         <span aria-hidden="true" className="whatsapp-soft-ring" />
         <img alt="WhatsApp" src="/images/logo-whatsapp.png" width={24} height={24} />
-        <span className="whatsapp-tooltip">Fale com um especialista!</span>
+        <span className="whatsapp-tooltip">Pedir orçamento no WhatsApp</span>
       </a>
 
       {/* Mobile sticky action bar */}
