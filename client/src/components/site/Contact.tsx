@@ -307,9 +307,6 @@ export function Footer() {
           <p>© {new Date().getFullYear()} Hard Metal Serralheria · Porto Alegre - RS</p>
           <p>Portões · Grades · Escadas · Sacadas · Estruturas metálicas</p>
         </div>
-        <p className="container pb-5 text-center text-xs text-steel-600">
-          Imagem da porta corta-fogo: <a href="https://commons.wikimedia.org/wiki/File:Durasteel_fire_door.jpg" target="_blank" rel="noopener noreferrer" className="underline hover:text-steel-400">Achim Hering / Wikimedia Commons</a> · CC BY 3.0
-        </p>
       </div>
     </footer>
   );
