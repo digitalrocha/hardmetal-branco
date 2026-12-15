@@ -1,5 +1,6 @@
 /* Botão flutuante de WhatsApp copiado de renatorochadigital.com */
 .whatsapp-float {
+  display: none !important;
   background: #25d366;
   border-radius: 999px;
   justify-content: center;
@@ -16,6 +17,11 @@
   overflow: visible;
   transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
   box-shadow: 0 4px 14px #25d36666;
+}
+@media (min-width: 1024px) {
+  .whatsapp-float {
+    display: flex !important;
+  }
 }
 .whatsapp-float:hover {
   background: #20bd5a;

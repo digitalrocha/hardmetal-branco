@@ -333,7 +333,7 @@ export function FloatingActions() {
         <span className="whatsapp-tooltip">Pedir orçamento no WhatsApp</span>
       </a>
 
-      {/* Mobile sticky action bar */}
+      {/* Mobile sticky action bar; the separate pulsing button is desktop-only. */}
       <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 gap-px border-t border-white/10 bg-steel-950/95 backdrop-blur-xl lg:hidden">
         <a
           href={`tel:${COMPANY.phonePrimaryE164}`}

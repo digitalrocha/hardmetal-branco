@@ -335,7 +335,7 @@ export function About() {
 
 export function CtaBand() {
   return (
-    <section className="relative overflow-hidden bg-lime py-16 text-steel-950 sm:py-20">
+    <section className="relative overflow-hidden bg-lime py-12 text-steel-950 sm:py-20">
       <div
         aria-hidden
         className="pointer-events-none absolute -right-10 top-1/2 -translate-y-1/2 select-none font-display text-[16rem] font-bold uppercase leading-none text-steel-950/[0.06] sm:text-[22rem]"
@@ -344,7 +344,7 @@ export function CtaBand() {
       </div>
       <div className="container relative flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
         <div>
-          <h2 className="font-display text-4xl font-bold uppercase leading-[0.95] sm:text-6xl">
+          <h2 className="font-display text-3xl font-bold uppercase leading-[0.95] sm:text-6xl">
             Orçamento rápido e sem compromisso
           </h2>
           <p className="mt-3 max-w-2xl text-lg font-medium text-steel-950/80">
