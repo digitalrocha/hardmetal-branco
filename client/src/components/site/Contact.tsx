@@ -319,16 +319,19 @@ export function Footer() {
 export function FloatingActions() {
   return (
     <>
-      {/* Desktop floating WhatsApp */}
-      <button
-        type="button"
-        onClick={() => openWhatsApp(undefined, "botao-flutuante")}
-        aria-label="Solicitar orçamento pelo WhatsApp"
-        className="group fixed bottom-6 right-6 z-40 hidden size-16 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_10px_40px_-5px_rgba(37,211,102,0.6)] transition-transform hover:scale-110 lg:flex"
+      {/* Desktop floating WhatsApp (copiado do site renatorochadigital.com) */}
+      <a
+        className="whatsapp-float hidden lg:flex"
+        href={whatsappLink()}
+        target="_blank"
+        rel="noreferrer"
+        onClick={() => trackLead("whatsapp", "botao-flutuante")}
+        aria-label="Fale com um especialista pelo WhatsApp"
       >
-        <span className="absolute inset-0 -z-10 animate-ping rounded-full bg-[#25D366]/40" />
-        <WhatsAppIcon className="size-8" />
-      </button>
+        <span aria-hidden="true" className="whatsapp-soft-ring" />
+        <img alt="WhatsApp" src="/images/logo-whatsapp.png" width={24} height={24} />
+        <span className="whatsapp-tooltip">Fale com um especialista!</span>
+      </a>
 
       {/* Mobile sticky action bar */}
       <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 gap-px border-t border-white/10 bg-steel-950/95 backdrop-blur-xl lg:hidden">

@@ -1,0 +1,95 @@
+/* Botão flutuante de WhatsApp copiado de renatorochadigital.com */
+.whatsapp-float {
+  background: #25d366;
+  border-radius: 999px;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+  display: flex;
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 30;
+  overflow: visible;
+  transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 14px #25d36666;
+}
+.whatsapp-float:hover {
+  background: #20bd5a;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px #25d36699;
+}
+.whatsapp-float img {
+  z-index: 2;
+  object-fit: contain;
+  border-radius: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+}
+.whatsapp-soft-ring {
+  pointer-events: none;
+  border: 2px solid #25d366b3;
+  border-radius: 999px;
+  position: absolute;
+  inset: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .whatsapp-soft-ring {
+    animation: whatsapp-soft-ring 2.8s ease-out infinite;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-soft-ring {
+    animation: none;
+  }
+}
+@keyframes whatsapp-soft-ring {
+  0% {
+    opacity: 0.65;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.7);
+  }
+}
+.whatsapp-tooltip {
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border: 1px solid #dce7f2;
+  color: #132033;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  background: #fffffff5;
+  border-radius: 5px;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: opacity 0.2s;
+  position: absolute;
+  top: 50%;
+  right: 56px;
+  transform: translateY(-50%);
+  box-shadow: 0 4px 14px #0000001a;
+}
+.whatsapp-float:hover .whatsapp-tooltip {
+  opacity: 1;
+}
+@media (width <= 620px) {
+  .whatsapp-float {
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    padding: 0;
+    bottom: 15px;
+    right: 15px;
+  }
+  .whatsapp-tooltip {
+    display: none;
+  }
+}
