@@ -324,11 +324,11 @@
   backdrop-filter: none !important;
 }
 
-.white-variant header [class*="text-steel-200"] {
+#root.white-variant header [class*="text-steel-200"] {
   color: #d5dadd !important;
 }
 
-.white-variant header [class*="text-white"] {
+#root.white-variant header [class*="text-white"] {
   color: #ffffff !important;
 }
 
