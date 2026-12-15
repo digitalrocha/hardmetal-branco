@@ -314,8 +314,14 @@
 }
 
 .white-variant header [class*="bg-steel-950"] {
-  background-color: rgba(10, 12, 13, 0.85) !important;
+  background-color: transparent !important;
   background-image: none !important;
+}
+
+.white-variant header {
+  background-color: transparent !important;
+  background-image: none !important;
+  backdrop-filter: none !important;
 }
 
 .white-variant header [class*="text-steel-200"] {
