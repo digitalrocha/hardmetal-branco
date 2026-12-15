@@ -190,8 +190,8 @@ export const SERVICES: Service[] = [
     title: "Portas de Aço",
     short: "Portas de aço resistentes para residências, empresas e condomínios.",
     items: ["Porta de aço", "Porta corta-fogo", "Portas sob medida"],
-    image: "/images/guarda-corpo-artistico-960.webp",
-    alt: "Guarda-corpo de ferro trabalhado",
+    image: "/images/porta-aco-960.webp",
+    alt: "Porta corta-fogo de aço com acabamento metálico",
   },
 ];
 
@@ -211,7 +211,8 @@ export type GalleryCategory =
   | "Grades"
   | "Escadas"
   | "Sacadas"
-  | "Estruturas";
+  | "Estruturas"
+  | "Portas";
 
 export type GalleryItem = {
   src: string;
@@ -266,6 +267,12 @@ export const GALLERY: GalleryItem[] = [
     caption: "Ferro trabalhado artístico",
   },
   {
+    src: img("porta-aco-960"),
+    alt: "Porta corta-fogo de aço com acabamento metálico",
+    category: "Portas",
+    caption: "Porta de aço corta-fogo",
+  },
+  {
     src: img("estrutura-metalica-1600"),
     alt: "Estrutura metálica azul de cobertura",
     category: "Estruturas",
@@ -298,6 +305,7 @@ export const GALLERY_CATEGORIES: ("Todos" | GalleryCategory)[] = [
   "Escadas",
   "Sacadas",
   "Estruturas",
+  "Portas",
 ];
 
 export const NAV_LINKS = [
