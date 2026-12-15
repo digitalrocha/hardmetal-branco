@@ -292,30 +292,25 @@
   background-color: rgba(10, 12, 13, 0.045) !important;
 }
 
-/* The white version also keeps the hero background completely white. */
-.white-variant #inicio {
-  background: #ffffff !important;
+/* Keep the original slideshow and contrast treatment in the hero. */
+.white-variant #inicio [class*="text-white"] {
+  color: #ffffff !important;
 }
 
-.white-variant #inicio > .absolute.inset-0.-z-20 {
-  display: none;
-}
-
-.white-variant #inicio [class*="text-white"],
 .white-variant #inicio [class*="text-steel-200"] {
-  color: #0a0c0d !important;
+  color: #d5dadd !important;
 }
 
 .white-variant #inicio [class*="text-steel-400"] {
-  color: #5d666b !important;
+  color: #8b9498 !important;
 }
 
 .white-variant #inicio [class*="border-white"] {
-  border-color: rgba(10, 12, 13, 0.22) !important;
+  border-color: rgba(255, 255, 255, 0.25) !important;
 }
 
 .white-variant #inicio [class*="bg-white/"] {
-  background-color: rgba(10, 12, 13, 0.045) !important;
+  background-color: rgba(255, 255, 255, 0.05) !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
