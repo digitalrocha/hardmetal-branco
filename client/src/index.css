@@ -313,6 +313,27 @@
   background-color: rgba(255, 255, 255, 0.05) !important;
 }
 
+.white-variant header [class*="bg-steel-950"] {
+  background-color: rgba(10, 12, 13, 0.85) !important;
+  background-image: none !important;
+}
+
+.white-variant header [class*="text-steel-200"] {
+  color: #d5dadd !important;
+}
+
+.white-variant header [class*="text-white"] {
+  color: #ffffff !important;
+}
+
+.white-variant header [class*="border-white"] {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.white-variant header [class*="bg-white/"] {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
 .white-variant .gallery-caption {
   color: #ffffff !important;
 }
