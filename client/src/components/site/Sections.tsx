@@ -75,7 +75,7 @@ const TRUST = [
 export function TrustBar() {
   const items = [...TRUST, ...TRUST];
   return (
-    <div className="relative border-y border-white/10 bg-lime text-steel-950">
+    <div className="trust-marquee-mobile-fit relative border-y border-white/10 bg-lime text-steel-950">
       <div className="flex overflow-hidden py-3.5">
         <div className="animate-marquee flex shrink-0 items-center gap-10 pr-10">
           {items.map((item, i) => (

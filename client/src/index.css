@@ -224,6 +224,12 @@
   }
 }
 
+@media (max-width: 639px) and (min-height: 800px) {
+  .trust-marquee-mobile-fit {
+    margin-top: calc(42.25rem - 100svh);
+  }
+}
+
 @keyframes kenburns {
   from {
     transform: scale(1.02);
