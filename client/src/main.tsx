@@ -4,4 +4,13 @@ import "./index.css";
 
 const root = document.getElementById("root")!;
 createRoot(root).render(<App />);
-requestAnimationFrame(() => root.classList.add("app-ready"));
+
+const revealApp = () => {
+  requestAnimationFrame(() => requestAnimationFrame(() => root.classList.add("app-ready")));
+};
+
+if ("fonts" in document) {
+  document.fonts.ready.then(revealApp);
+} else {
+  revealApp();
+}
