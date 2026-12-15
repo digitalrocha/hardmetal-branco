@@ -256,6 +256,42 @@
   animation: marquee 32s linear infinite;
 }
 
+/* White variant: same content and imagery, with a light page background. */
+.white-variant {
+  background: #ffffff;
+}
+
+.white-variant :not(#inicio)[class*="bg-steel-950"],
+.white-variant :not(#inicio)[class*="bg-steel-900"],
+.white-variant :not(#inicio)[class*="bg-steel-850"],
+.white-variant :not(#inicio)[class*="bg-steel-800"],
+.white-variant :not(#inicio).bg-brushed {
+  background-color: #ffffff !important;
+  background-image: none !important;
+}
+
+.white-variant :not(#inicio)[class*="bg-steel-900"],
+.white-variant :not(#inicio)[class*="bg-steel-850"] {
+  background-color: #f5f6f6 !important;
+}
+
+.white-variant :not(#inicio)[class*="text-white"],
+.white-variant :not(#inicio)[class*="text-steel-200"] {
+  color: #0a0c0d !important;
+}
+
+.white-variant :not(#inicio)[class*="text-steel-400"] {
+  color: #5d666b !important;
+}
+
+.white-variant :not(#inicio)[class*="border-white"] {
+  border-color: rgba(10, 12, 13, 0.14) !important;
+}
+
+.white-variant :not(#inicio)[class*="bg-white/"] {
+  background-color: rgba(10, 12, 13, 0.045) !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-kenburns,
   .animate-marquee {

@@ -3,6 +3,7 @@ import App from "./App";
 import "./index.css";
 
 const root = document.getElementById("root")!;
+root.classList.add("white-variant");
 createRoot(root).render(<App />);
 
 const revealApp = () => {
