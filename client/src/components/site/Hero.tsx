@@ -195,17 +195,7 @@ export function Hero() {
             className="font-display text-[3.1rem] font-bold uppercase leading-[0.9] text-white sm:text-7xl lg:text-[6.5rem]"
           >
             Portões, grades, escadas e{" "}
-            <span className="relative inline-block text-lime">
-              estruturas metálicas
-              <svg
-                className="absolute -bottom-2 left-0 h-3 w-full text-lime/70"
-                viewBox="0 0 200 12"
-                preserveAspectRatio="none"
-                aria-hidden
-              >
-                <path d="M0 8 L200 2" stroke="currentColor" strokeWidth="3" />
-              </svg>
-            </span>
+            <span className="text-lime">estruturas metálicas</span>
           </motion.h1>
 
           <motion.p
