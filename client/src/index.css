@@ -292,6 +292,32 @@
   background-color: rgba(10, 12, 13, 0.045) !important;
 }
 
+/* The white version also keeps the hero background completely white. */
+.white-variant #inicio {
+  background: #ffffff !important;
+}
+
+.white-variant #inicio > .absolute.inset-0.-z-20 {
+  display: none;
+}
+
+.white-variant #inicio [class*="text-white"],
+.white-variant #inicio [class*="text-steel-200"] {
+  color: #0a0c0d !important;
+}
+
+.white-variant #inicio [class*="text-steel-400"] {
+  color: #5d666b !important;
+}
+
+.white-variant #inicio [class*="border-white"] {
+  border-color: rgba(10, 12, 13, 0.22) !important;
+}
+
+.white-variant #inicio [class*="bg-white/"] {
+  background-color: rgba(10, 12, 13, 0.045) !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-kenburns,
   .animate-marquee {
